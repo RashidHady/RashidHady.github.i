@@ -1,0 +1,90 @@
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #eb1616;
+  padding: 10px 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+.image {
+    height: 30px;
+    width: 120px;
+}
+
+
+/* Form styling */
+.form-container {
+  width: 300px;
+  margin: 40px auto;
+  margin-right: 80px;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background: #f9f9f9;
+}
+
+.form-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 6px;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 8px;
+  box-sizing: border-box;
+}
+
+.form-buttons {
+  display: flex;
+  justify-content: space-between;
+}
+
+.form-buttons input {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.form-buttons input[type="reset"] {
+  background: #ccc;
+}
+
+.form-buttons input[type="submit"] {
+  background: #af6b4c;
+  color: white;
+}
+
+.form-buttons input[type="submit"]:hover {
+  background: #d91a1a;
+}
+
+/* Footer styles */
+footer {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 10px 0;
+}
+
+
+
+
